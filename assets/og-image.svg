@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="glow1" cx="20%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0b0f17" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="85%" cy="80%" r="55%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0b0f17" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#0b0f17"/>
+  <rect width="1200" height="630" fill="url(#glow1)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+  <rect x="64" y="64" width="1072" height="502" rx="28" fill="#131b2b" stroke="#334155" stroke-width="2"/>
+  <rect x="116" y="130" width="76" height="76" rx="20" fill="url(#accent)"/>
+  <text x="154" y="179" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="800" font-size="32" fill="#082f49">YS</text>
+  <text x="116" y="295" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-weight="800" font-size="68" fill="#f1f5f9">Yair Stein</text>
+  <text x="116" y="362" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-weight="600" font-size="34" fill="#38bdf8">Software Developer · Android &amp; Web</text>
+  <text x="116" y="425" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="25" fill="#94a3b8">GitHub Projects Portfolio · Android Studio · Java · JavaScript · PHP</text>
+  <rect x="116" y="476" width="290" height="44" rx="22" fill="#34d399" fill-opacity="0.16" stroke="#34d399" stroke-opacity="0.45"/>
+  <text x="261" y="505" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="20" fill="#34d399">github.com/yairstein2002-afk</text>
+</svg>

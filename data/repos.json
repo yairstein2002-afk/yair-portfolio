@@ -1,0 +1,164 @@
+{
+  "generatedAt": "2026-12-01T11:52:47.309Z",
+  "username": "yairstein2002-afk",
+  "profile": {
+    "login": "yairstein2002-afk",
+    "name": "yairstein2002-afk",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/258483860?v=4",
+    "bio": "",
+    "location": "",
+    "blog": "",
+    "htmlUrl": "https://github.com/yairstein2002-afk",
+    "publicRepos": 4,
+    "followers": 1,
+    "following": 0,
+    "createdAt": "2026-01-31T18:43:27Z"
+  },
+  "repos": [
+    {
+      "id": 1298892297,
+      "name": "british-english-vault",
+      "fullName": "yairstein2002-afk/british-english-vault",
+      "description": "",
+      "htmlUrl": "https://github.com/yairstein2002-afk/british-english-vault",
+      "homepage": "https://british-english-vault.vercel.app",
+      "language": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "bytes": 914571,
+          "percent": 77.7
+        },
+        {
+          "name": "CSS",
+          "bytes": 168698,
+          "percent": 14.3
+        },
+        {
+          "name": "HTML",
+          "bytes": 93651,
+          "percent": 8
+        }
+      ],
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "size": 9595,
+      "fork": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "license": null,
+      "createdAt": "2026-07-13T05:15:41Z",
+      "updatedAt": "2026-10-31T20:08:18Z",
+      "pushedAt": "2026-11-25T09:42:10Z",
+      "ogImageUrl": "https://opengraph.githubassets.com/1/yairstein2002-afk/british-english-vault",
+      "release": null,
+      "platform": "web"
+    },
+    {
+      "id": 1161766085,
+      "name": "RecipeMaster",
+      "fullName": "yairstein2002-afk/RecipeMaster",
+      "description": "מערכת לניהול מתכונים וסרטונים מבוססת PHP ו-MySQL.",
+      "htmlUrl": "https://github.com/yairstein2002-afk/RecipeMaster",
+      "homepage": "https://recipe-master-nu.vercel.app",
+      "language": "PHP",
+      "languages": [
+        {
+          "name": "PHP",
+          "bytes": 202869,
+          "percent": 96.2
+        },
+        {
+          "name": "HTML",
+          "bytes": 7954,
+          "percent": 3.8
+        }
+      ],
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "size": 382,
+      "fork": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "license": null,
+      "createdAt": "2026-02-19T13:49:40Z",
+      "updatedAt": "2026-10-26T15:34:36Z",
+      "pushedAt": "2026-10-26T15:34:32Z",
+      "ogImageUrl": "https://opengraph.githubassets.com/1/yairstein2002-afk/RecipeMaster",
+      "release": null,
+      "platform": "web"
+    },
+    {
+      "id": 1146837616,
+      "name": "tasks-app",
+      "fullName": "yairstein2002-afk/tasks-app",
+      "description": "",
+      "htmlUrl": "https://github.com/yairstein2002-afk/tasks-app",
+      "homepage": "https://tasks-app-three-ebon.vercel.app",
+      "language": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "bytes": 30155,
+          "percent": 47.4
+        },
+        {
+          "name": "HTML",
+          "bytes": 23562,
+          "percent": 37.1
+        },
+        {
+          "name": "CSS",
+          "bytes": 9877,
+          "percent": 15.5
+        }
+      ],
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "size": 25,
+      "fork": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "license": null,
+      "createdAt": "2026-01-31T19:01:37Z",
+      "updatedAt": "2026-07-06T12:48:05Z",
+      "pushedAt": "2026-01-31T19:03:57Z",
+      "ogImageUrl": "https://opengraph.githubassets.com/1/yairstein2002-afk/tasks-app",
+      "release": null,
+      "platform": "web"
+    },
+    {
+      "id": 1222270673,
+      "name": "phone-pro",
+      "fullName": "yairstein2002-afk/phone-pro",
+      "description": "An advanced contact manager app using Java and SharedPreferences",
+      "htmlUrl": "https://github.com/yairstein2002-afk/phone-pro",
+      "homepage": null,
+      "language": "Java",
+      "languages": [
+        {
+          "name": "Java",
+          "bytes": 17260,
+          "percent": 100
+        }
+      ],
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "size": 32,
+      "fork": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "license": null,
+      "createdAt": "2026-04-27T07:47:31Z",
+      "updatedAt": "2026-05-14T13:38:08Z",
+      "pushedAt": "2026-05-14T13:38:03Z",
+      "ogImageUrl": "https://opengraph.githubassets.com/1/yairstein2002-afk/phone-pro",
+      "release": null,
+      "platform": "android"
+    }
+  ]
+}
