@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yair-portfolio-navy.vercel.app/sitemap.xml
