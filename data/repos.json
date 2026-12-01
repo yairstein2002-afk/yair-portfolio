@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T11:52:47.309Z",
+  "generatedAt": "2026-12-01T13:41:39.885Z",
   "username": "yairstein2002-afk",
   "profile": {
     "login": "yairstein2002-afk",
@@ -9,12 +9,36 @@
     "location": "",
     "blog": "",
     "htmlUrl": "https://github.com/yairstein2002-afk",
-    "publicRepos": 4,
+    "publicRepos": 5,
     "followers": 1,
     "following": 0,
     "createdAt": "2026-01-31T18:43:27Z"
   },
   "repos": [
+    {
+      "id": 1479366271,
+      "name": "yair-portfolio",
+      "fullName": "yairstein2002-afk/yair-portfolio",
+      "description": "Developer Portfolio — Android Studio & Web Projects (synced with GitHub Actions)",
+      "htmlUrl": "https://github.com/yairstein2002-afk/yair-portfolio",
+      "homepage": "https://yair-portfolio-navy.vercel.app",
+      "language": "JavaScript",
+      "languages": [],
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "size": 0,
+      "fork": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "license": null,
+      "createdAt": "2026-12-01T13:40:21Z",
+      "updatedAt": "2026-12-01T13:41:29Z",
+      "pushedAt": "2026-12-01T13:41:24Z",
+      "ogImageUrl": "https://opengraph.githubassets.com/1/yairstein2002-afk/yair-portfolio",
+      "release": null,
+      "platform": "web"
+    },
     {
       "id": 1298892297,
       "name": "british-english-vault",
