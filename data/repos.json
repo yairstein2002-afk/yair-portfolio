@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T13:41:39.885Z",
+  "generatedAt": "2026-12-03T03:33:59.086Z",
   "username": "yairstein2002-afk",
   "profile": {
     "login": "yairstein2002-afk",
@@ -23,18 +23,34 @@
       "htmlUrl": "https://github.com/yairstein2002-afk/yair-portfolio",
       "homepage": "https://yair-portfolio-navy.vercel.app",
       "language": "JavaScript",
-      "languages": [],
+      "languages": [
+        {
+          "name": "JavaScript",
+          "bytes": 91668,
+          "percent": 67.2
+        },
+        {
+          "name": "CSS",
+          "bytes": 32119,
+          "percent": 23.6
+        },
+        {
+          "name": "HTML",
+          "bytes": 12524,
+          "percent": 9.2
+        }
+      ],
       "topics": [],
       "stars": 0,
       "forks": 0,
-      "size": 0,
+      "size": 42,
       "fork": false,
       "archived": false,
       "defaultBranch": "main",
       "license": null,
       "createdAt": "2026-12-01T13:40:21Z",
       "updatedAt": "2026-12-01T13:41:29Z",
-      "pushedAt": "2026-12-01T13:41:24Z",
+      "pushedAt": "2026-12-01T13:41:40Z",
       "ogImageUrl": "https://opengraph.githubassets.com/1/yairstein2002-afk/yair-portfolio",
       "release": null,
       "platform": "web"
